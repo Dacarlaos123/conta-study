@@ -1,0 +1,28 @@
+{
+  "id": "./conta-study/",
+  "name": "ContaStudy",
+  "short_name": "ContaStudy",
+  "description": "PWA interactiva para estudiar Contaduría Pública en México: Contabilidad General, NIF, Derecho Mercantil, Personas Físicas y Morales, Fiscal y Ley Federal del Trabajo.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#FFFFFF",
+  "background_color": "#FFFFFF",
+  "lang": "es-MX",
+  "categories": ["education", "finance", "productivity"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
