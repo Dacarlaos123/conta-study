@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'conta-study-v1';
+const CACHE_NAME = 'conta-study-v2';
 const CACHE_PREFIX = 'conta-study-';
 
 const CORE_ASSETS = [
